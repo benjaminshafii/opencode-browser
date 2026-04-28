@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/benjaminshafii-opencode-browser-badge.png)](https://mseep.ai/app/benjaminshafii-opencode-browser)
+
 # OpenCode Browser
 
 Browser automation for [OpenCode](https://github.com/opencode-ai/opencode) via Chrome extension + Native Messaging.
